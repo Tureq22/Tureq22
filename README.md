@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Luiz 👋
 
-<!--
-**Tureq22/Tureq22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineering | Backend Developer | Future DevSecOps Engineer
 
-Here are some ideas to get you started:
+I'm passionate about backend development, Linux, cybersecurity and cloud technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##  Currently learning
+
+- Python
+- Docker
+- Linux
+- DevSecOps
+- CI/CD
+- Security+
+- Azure / AWS
+
+##  Technologies
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
+
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+
+Python • JavaScript • Java • C • SQL Server • MySQL • Docker • Linux • Git
+
+##  Current goals
+
+- Graduate in Software Engineering
+- Build DevSecOps projects
+- Obtain Security+
+- Get an international remote position
+
+##  Contact
+
+LinkedIn:
+Email:
