@@ -1,5 +1,4 @@
-# Hi, I'm Luiz 👋
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Luiz+Felipe!;Ol%C3%A1%2C+eu+sou+Luiz+Felipe!;Hola%2C+soy+Luiz+Felipe!;Bonjour%2C+je+suis+Luiz+Felipe!;Ciao%2C+sono+Luiz+Felipe!;Hallo%2C+ich+bin+Luiz+Felipe!;Ol%C3%A1%2C+sou+o+Luiz+Felipe!" alt="Typing SVG" />
+# <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Luiz+Felipe!;Ol%C3%A1%2C+eu+sou+Luiz+Felipe!;Hola%2C+soy+Luiz+Felipe!;Bonjour%2C+je+suis+Luiz+Felipe!;Ciao%2C+sono+Luiz+Felipe!;Hallo%2C+ich+bin+Luiz+Felipe!;Ol%C3%A1%2C+sou+o+Luiz+Felipe!" alt="Typing SVG" />
 
 Software Engineering | Backend Developer | Future DevSecOps Engineer
 
