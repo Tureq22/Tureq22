@@ -4,7 +4,7 @@ Software Engineering | Backend Developer | Future DevSecOps Engineer
 
 I'm passionate about backend development, Linux, cybersecurity and cloud technologies.
 
-##  Currently learning
+##  Currently working and learning
 
 - Python
 - Docker
@@ -24,16 +24,24 @@ I'm passionate about backend development, Linux, cybersecurity and cloud technol
 
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
-Python • JavaScript • Java • C • SQL Server • MySQL • Docker • Linux • Git
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+
+![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
+
+![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black)
+
+![Microsoft SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?logo=microsoftsqlserver&logoColor=white)
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+
 
 ##  Current goals
 
 - Graduate in Software Engineering
 - Build DevSecOps projects
-- Obtain Security+
-- Get an international remote position
+- Develop and automate systems
 
 ##  Contact
 
-LinkedIn:
-Email:
+LinkedIn: www.linkedin.com/in/luiz-felipe-tureck-87aa14206
+Email: luizfelipetureck2@gmail.com
