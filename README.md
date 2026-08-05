@@ -9,9 +9,6 @@ I'm passionate about backend development, Linux, cybersecurity and cloud technol
 - Python
 - Docker
 - Linux
-- DevSecOps
-- CI/CD
-- Azure / AWS
 
 ##  Technologies
 
@@ -44,8 +41,6 @@ I'm passionate about backend development, Linux, cybersecurity and cloud technol
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-844FBA?logo=terraform&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonwebservices&logoColor=FF9900)
 
 ##  Currently Learning
 
@@ -54,13 +49,6 @@ I'm passionate about backend development, Linux, cybersecurity and cloud technol
 - CI/CD
 - Infrastructure as Code
 - Cybersecurity
-
-
-##  Current goals
-
-- Graduate in Software Engineering
-- Build DevSecOps projects
-- Develop and automate systems
 
 ##  Contact
 
